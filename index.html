@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Panda Pet Hub | Pet shop in Kalpana Square, Bhubaneswar</title>
+<meta name="claude:search" content="A website for Panda Pet Hub, a pet shop with a glass welcome panel over a flowing silk banner. Visitors pick dog, cat or bird to see supplies, read about services and find contact details. Bright, friendly pet store landing page.">
+<meta name="description" content="Panda Pet Hub, pet shop in Kalpana Square, Bhubaneswar, Odisha: food, toys and supplies for dogs, cats and birds, with breed and colour browsing. Open 24/7. WhatsApp or call to order.">
+<meta name="theme-color" content="#2e7d4f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Panda Pet Hub | Pet shop in Kalpana Square, Bhubaneswar">
+<meta property="og:description" content="Food, toys and supplies for dogs, cats and birds. Browse breeds and colours, then get a token to reserve. Open 24/7.">
+<meta property="og:locale" content="en_IN">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"PetStore","name":"Panda Pet Hub","telephone":"+919692104804","address":{"@type":"PostalAddress","streetAddress":"Kalpana Square","addressLocality":"Bhubaneswar","addressRegion":"Odisha","addressCountry":"IN"},"openingHours":"Mo-Su 00:00-23:59"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
+--bg:#fbf3e4;--ink:#1f3d2b;--teal:#2e7d4f;--on-teal:#fff;--sun:#f28c28;--on-sun:#1f3d2b;--pink:#ffd9a8;--card:#fffaf0}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14241a;--ink:#f5ead2;--card:#203529}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14241a;--ink:#f5ead2;--card:#203529}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(5.5rem + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:500 1.05rem/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+.w{max-width:66rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-weight:800;line-height:1.05}
+h1{font-size:clamp(2.8rem,9vw,6rem);letter-spacing:-.03em}
+h2{font-size:clamp(1.8rem,5vw,2.8rem);margin-bottom:1.25rem}
+a{color:inherit}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center;padding-top:1rem;padding-bottom:1rem}
+nav b{font-size:1.4rem;font-weight:800;margin-right:auto}
+.hero{background:var(--teal);color:var(--on-teal);border-radius:1.5rem;text-align:center;display:grid;grid-template-columns:1.1fr .9fr;gap:1.5rem;align-items:center;padding:3.5rem 2rem;position:relative;isolation:isolate;overflow:hidden;text-shadow:0 1px 12px #0c2a17}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.btn{text-shadow:none}
+.hero p{max-width:34rem;margin:1.25rem auto 1.75rem}
+.btn{display:inline-block;background:var(--sun);color:var(--on-sun);padding:.8rem 1.6rem;border-radius:3rem;text-decoration:none;font-weight:800}
+section{padding-top:4.5rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem}
+button{font-family:inherit;font-size:1rem;font-weight:800;padding:.7rem 1.4rem;border-radius:3rem;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}
+button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#panel{background:var(--pink);color:#1f3d2b;border-radius:1.5rem;padding:2rem}
+#panel ul{padding-left:1.2rem;columns:14rem;margin-top:.75rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.grid div{background:var(--card);border-radius:1rem;padding:1.5rem}
+footer{background:var(--sun);color:var(--on-sun);margin-top:4.5rem;padding:3rem 0}
+.glass{max-width:46rem;margin:auto;padding:2.5rem 1.25rem;border-radius:2.5rem;background:linear-gradient(135deg,#ffffff38,#ffffff0d 55%,#ffffff24);-webkit-backdrop-filter:blur(10px) saturate(1.6);backdrop-filter:blur(10px) saturate(1.6);border:1px solid #ffffff66;box-shadow:inset 0 1px 1px #fff9,inset 0 -8px 20px #ffffff1f,0 18px 40px #0004}
+.glass h1{font-size:clamp(2.2rem,7vw,4.5rem)}
+.btn,button{transition:transform .35s cubic-bezier(.3,2,.5,1),color .3s}
+.btn{font-size:1.2rem;padding:1.05rem 2.2rem;box-shadow:0 8px 24px #f28c2866}
+.btn:hover{transform:scale(1.08);box-shadow:0 12px 36px #f28c28b3}
+button{font-size:1.1rem;padding:.85rem 1.6rem}
+button:hover{transform:scale(1.05)}
+.jelly{animation:jelly .6s ease-out}
+@keyframes jelly{30%{scale:1.2 1.05}50%{scale:1.05 1.18}70%{scale:1.12 1.08}}
+@media(prefers-reduced-motion:reduce){.jelly{animation:none}}
+.tabs{position:relative;isolation:isolate;display:inline-flex;gap:.25rem;padding:.3rem;background:var(--card);border-radius:2rem;max-width:100%}
+.tabs button{border-color:transparent}
+.tabs button[aria-pressed="true"]{background:none;color:var(--bg)}
+#pill{position:absolute;left:0;top:0;z-index:-1;border-radius:3rem;background:var(--ink);transition:.4s cubic-bezier(.3,1.3,.5,1)}
+.reveal{opacity:0;translate:0 3.5rem;scale:.94;filter:blur(6px);transition:opacity .9s,translate .9s cubic-bezier(.2,.8,.2,1),scale .9s,filter .9s}
+.reveal.in{opacity:1;translate:0;scale:1;filter:none}
+.grid div:nth-child(2).reveal{transition-delay:.12s,.12s,.12s,.12s,0s,0s}
+.grid div:nth-child(3).reveal{transition-delay:.24s,.24s,.24s,.24s,0s,0s}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.glass{position:relative;border:0;box-shadow:inset 0 1px 1px #fff9,inset 0 -8px 20px #ffffff1f,0 0 28px #f28c28aa,0 0 60px #58b36866,0 18px 40px #0004}
+.glass::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:4px;background:linear-gradient(135deg,#f28c28,#fbf3e4,#58b368,#f28c28);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;animation:hue 4s ease-in-out infinite}
+@keyframes hue{50%{opacity:.55}}
+@media(prefers-reduced-motion:reduce){.glass::before{animation:none}}
+#q{display:block;width:100%;max-width:30rem;font:inherit;padding:.9rem 1.4rem;border-radius:3rem;border:2px solid var(--ink);background:var(--card);color:var(--ink);margin-bottom:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem}
+.chips span{background:#fff;padding:.35rem .9rem;border-radius:2rem;font-size:.95rem}
+.sub{margin-top:1.5rem;font-size:1.3rem;text-transform:capitalize}
+.note{margin-top:1.25rem;font-size:.95rem}
+.chips button.chip{font-size:.95rem;padding:.35rem .9rem;border:0;background:#fffaf0;color:#1f3d2b;cursor:pointer;transition:transform .35s cubic-bezier(.3,2,.5,1),background .25s}
+.chips button.chip:hover{background:var(--sun)}
+.chips button.chip.on{background:#1f3d2b;color:#fff}
+.cbox{margin-top:.75rem;background:#ffffff66;border-radius:1rem;padding:1rem}
+.chips i{display:inline-block;width:1rem;height:1rem;border-radius:50%;border:1px solid #0004;margin-right:.45rem;vertical-align:-.15em}
+dialog{border:0;border-radius:1.5rem;padding:1.5rem;width:calc(100% - 2rem);max-width:23rem;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#000a}
+.mode{display:flex;gap:.5rem;margin:1rem 0}
+dialog input{display:block;width:100%;font:inherit;padding:.8rem 1.2rem;border-radius:2rem;border:2px solid var(--ink);background:var(--bg);color:var(--ink);margin-bottom:.75rem}
+#auth{padding:.5rem 1.1rem;font-size:1rem}
+#err{color:#c0264f;min-height:1.2em;margin:0 0 .5rem}
+#hist{margin:-.25rem 0 1rem}
+#hist[hidden]{display:none}
+.glass{width:100%}
+.glass h1{font-size:clamp(2rem,5vw,3.6rem)}
+.pets svg{display:block;width:100%;max-width:30rem;height:auto;margin:auto;filter:drop-shadow(0 14px 24px #0005);transition:transform .5s}
+.pets svg:hover{transform:rotate(-2deg) scale(1.04)}
+.bob{animation:bob 4s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes bob{50%{transform:translateY(-8px)}}
+nav a{position:relative;text-decoration:none;transition:color .3s}
+nav a::after{content:"";position:absolute;left:0;bottom:-3px;height:3px;width:100%;border-radius:2px;background:var(--sun);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav a:hover::after{transform:scaleX(1)}
+.grid div.reveal{transition:opacity .9s,translate .9s cubic-bezier(.2,.8,.2,1),scale .9s,filter .9s,transform .35s,box-shadow .35s}
+.grid div:hover{transform:translateY(-6px);box-shadow:0 14px 30px #1f3d2b26}
+.chips span{transition:transform .25s}
+.chips span:hover{transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){.bob{animation:none}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:2rem 1rem}.glass{padding:1.75rem 1rem;border-radius:2rem}.pets svg{max-width:22rem}}
+@media(max-width:520px){.w{padding:0 1rem}nav{gap:.6rem 1rem}nav b{width:100%}section{padding-top:3rem}#panel{padding:1.25rem}.tabs button{font-size:.95rem;padding:.65rem 1.1rem}.btn{font-size:1.05rem;padding:.9rem 1.6rem}footer .btn{flex:1 1 100%;text-align:center}}
+body{-webkit-font-smoothing:antialiased}
+nav.w{position:sticky;top:.5rem;z-index:50;margin-top:.75rem;padding:.7rem 1.4rem;border-radius:3rem;background:color-mix(in srgb,var(--bg) 78%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid color-mix(in srgb,var(--ink) 12%,transparent);box-shadow:0 8px 28px #1f3d2b14}
+nav b{letter-spacing:-.01em}
+main.w{margin-top:1rem}
+.hero{border-radius:2rem;box-shadow:0 30px 60px -24px #1f3d2b80}
+h1{letter-spacing:-.035em}
+section{padding-top:6rem}
+section h2[data-k]::before{content:attr(data-k);display:block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:.6rem}
+.trust{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:1.5rem 0 0;padding:0}
+.trust li{font-size:.85rem;padding:.3rem .85rem;border-radius:2rem;background:#ffffff26;border:1px solid #ffffff40}
+.grid div{border:1px solid color-mix(in srgb,var(--ink) 10%,transparent);box-shadow:0 1px 2px #1f3d2b0d;padding:1.75rem}
+.grid div::before{content:"";display:block;width:2.2rem;height:4px;border-radius:2px;background:var(--sun);margin-bottom:1rem}
+#panel{box-shadow:0 20px 40px -24px #1f3d2b66}
+@media(max-width:520px){section{padding-top:3.5rem}nav.w{padding:.6rem 1rem}}
+h2{letter-spacing:-.02em}
+footer{background:#1f3d2b;color:#fbf3e4;border-radius:2rem 2rem 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.cta .btn{font-size:1.05rem;padding:.9rem 1.6rem}
+.btn.ghost{background:none;color:#fbf3e4;border:2px solid #fbf3e480;box-shadow:none}
+.btn.ghost:hover{background:#fbf3e41f;box-shadow:none}
+.link{display:inline-block;margin-top:.75rem;font-weight:800;color:var(--teal);text-decoration:none}
+.link:hover{text-decoration:underline}
+.pcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem}
+.pcard{display:flex;flex-direction:column;background:var(--card);border-radius:1.5rem;overflow:hidden;border:1px solid color-mix(in srgb,var(--ink) 10%,transparent);transition:transform .35s,box-shadow .35s}
+.pcard:hover{transform:translateY(-8px);box-shadow:0 24px 40px -20px #1f3d2b66}
+.pcard .top{font-size:4.5rem;line-height:1;text-align:center;padding:1.75rem 0;background:var(--c)}
+.pcard .body{display:flex;flex-direction:column;gap:.75rem;padding:1.5rem;flex:1}
+.pcard ul{padding-left:1.1rem}
+.pcard .btn{margin-top:auto;text-align:center;font-size:1rem;padding:.8rem 1.4rem}
+.pcard.reveal{transition:opacity .9s,translate .9s cubic-bezier(.2,.8,.2,1),scale .9s,filter .9s,transform .35s,box-shadow .35s}
+.pcard:nth-child(2).reveal{transition-delay:.12s,.12s,.12s,.12s,0s,0s}
+.pcard:nth-child(3).reveal{transition-delay:.24s,.24s,.24s,.24s,0s,0s}
+.fab{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:60;width:3.5rem;height:3.5rem;border-radius:50%;display:grid;place-items:center;font-size:1.6rem;text-decoration:none;background:var(--teal);color:#fff;box-shadow:0 10px 24px #1f3d2b66;transition:transform .35s cubic-bezier(.3,2,.5,1)}
+.fab:hover{transform:scale(1.12) rotate(-6deg)}
+.cbox .chips span{cursor:pointer;border:2px solid transparent}
+.cbox .chips span.sel{background:#1f3d2b;color:#fff;border-color:#1f3d2b}
+.cbox .chips span.sel::after{content:" \2713";font-weight:800}
+.cbox .btn{display:inline-block;font-size:1rem;padding:.8rem 1.5rem;margin-top:.75rem;background:var(--teal);color:#fff;box-shadow:none}
+[hidden]{display:none!important}
+.ordercard{max-width:40rem;background:var(--card);border-radius:1.5rem;padding:2rem;border:1px solid color-mix(in srgb,var(--ink) 10%,transparent);box-shadow:0 20px 40px -28px #1f3d2b66}
+.ordercard .btn{font-size:1.05rem;padding:.9rem 1.6rem;border:0;cursor:pointer}
+.ordercard ol{padding-left:1.2rem;margin-bottom:1rem}
+.tokrow{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin:.4rem 0 1rem}
+#tokv{font-size:clamp(1.5rem,6vw,2.2rem);font-weight:800;letter-spacing:.08em;background:var(--pink);color:#1f3d2b;padding:.4rem 1rem;border-radius:1rem}
+.cta2{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn.green{background:var(--teal);color:#fff;box-shadow:none}
+.cbox button.btn{border:0;cursor:pointer;margin-right:.5rem}
+.tokbox{margin-top:1rem;padding-top:1rem;border-top:1px solid #1f3d2b33}
+.tokv{font-size:clamp(1.5rem,6vw,2.2rem);font-weight:800;letter-spacing:.08em;margin:.25rem 0 .75rem}
+.oform label{display:block;font-weight:800;margin-bottom:.75rem}
+.oform input{display:block;width:100%;max-width:22rem;margin-top:.3rem;font:inherit;padding:.8rem 1.2rem;border-radius:2rem;border:2px solid #1f3d2b;background:#fff;color:#1f3d2b}
+@media(max-width:600px){
+nav.w{position:static!important}
+html{scroll-padding-top:1rem}
+.oform input,.oform button{max-width:100%;width:100%;box-sizing:border-box;font-size:1rem}
+.tokv{font-size:2rem;overflow-wrap:anywhere}
+}
+/* phone design */
+@media(max-width:600px){
+body{padding-bottom:5rem}
+nav.w{position:fixed!important;top:auto;bottom:calc(.6rem + env(safe-area-inset-bottom,0px));left:.6rem;right:.6rem;margin:0;padding:.45rem;display:grid;grid-template-columns:repeat(4,1fr);gap:.25rem;border-radius:1.5rem;text-align:center;box-shadow:0 10px 30px #1f3d2b40}
+nav b{display:none}
+nav a{padding:.7rem 0;font-size:.85rem;font-weight:800;border-radius:1rem}
+nav a:active{background:var(--sun);color:var(--on-sun)}
+.fab{bottom:calc(5.5rem + env(safe-area-inset-bottom,0px))}
+.w{padding:0 .75rem}
+.hero{padding:1.25rem .75rem;text-align:center}
+h1{font-size:2.1rem;line-height:1.1}
+h2{font-size:1.6rem;line-height:1.2}
+.pets svg{max-width:16rem;margin:auto;display:block}
+.trust{gap:.35rem}
+section{padding-top:2.5rem}
+#q{width:100%;box-sizing:border-box;font-size:1rem}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.tabs button{padding:.75rem .25rem}
+#panel{padding:1rem;border-radius:1.25rem}
+.cta2{display:grid;gap:.6rem;margin-top:1rem}
+.cta2 .btn{width:100%;box-sizing:border-box;text-align:center}
+.pcards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.9rem;padding-bottom:.75rem}
+.pcard{flex:0 0 82%;scroll-snap-align:center}
+.pcard .top{font-size:3.25rem;padding:1.1rem 0}
+.grid div{padding:1.25rem}
+}
+</style>
+</head>
+<body>
+<a class="fab" href="https://wa.me/919692104804?text=Hi%20Panda%20Pet%20Hub" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">💬</a>
+<nav class="w"><b>🐾 Panda Pet Hub</b><a href="#shop">Shop</a><a href="#products">Products</a><a href="#services">Services</a><a href="#visit">About us</a></nav>
+<main class="w">
+<header class="hero">
+<canvas id="silk" aria-hidden="true"></canvas>
+<div class="glass">
+<h1>Welcome to Panda Pet Hub</h1>
+<p>Food, toys, care supplies and honest advice for dogs, cats and birds.</p>
+<a class="btn" href="#shop">See what we stock</a>
+<ul class="trust"><li>Open 24/7</li><li>Kalpana Square, Bhubaneswar</li><li>Dogs · Cats · Birds</li></ul>
+</div>
+<div class="pets"><svg viewBox="0 0 400 320" role="img" aria-label="Illustration of a dog, a cat and a parrot">
+<circle cx="200" cy="170" r="140" fill="#fbf3e4"/><circle cx="200" cy="170" r="140" fill="none" stroke="#f28c28" stroke-width="6" stroke-dasharray="2 14" stroke-linecap="round"/>
+<ellipse cx="200" cy="262" rx="120" ry="10" fill="#1f3d2b" opacity=".12"/>
+<g class="bob" style="--d:.4s"><path d="M196 114l-7 22 11-6 7 6-3-22z" fill="#f28c28"/><ellipse cx="200" cy="85" rx="24" ry="32" fill="#2e7d4f"/><circle cx="200" cy="52" r="18" fill="#58b368"/><path d="M214 52l14 6-14 8z" fill="#f28c28"/><circle cx="207" cy="49" r="3.5" fill="#fff"/><circle cx="208" cy="49" r="1.7" fill="#111"/><path d="M184 80q-6 26 14 36 6-24-14-36z" fill="#1f5a37"/></g>
+<g class="bob" style="--d:0s"><ellipse cx="82" cy="170" rx="18" ry="40" fill="#8a5a2b" transform="rotate(14 82 170)"/><ellipse cx="178" cy="170" rx="18" ry="40" fill="#8a5a2b" transform="rotate(-14 178 170)"/><circle cx="130" cy="190" r="56" fill="#e5a95c"/><ellipse cx="130" cy="208" rx="26" ry="20" fill="#fbf3e4"/><circle cx="110" cy="180" r="6" fill="#2b1a0e"/><circle cx="150" cy="180" r="6" fill="#2b1a0e"/><ellipse cx="130" cy="200" rx="10" ry="7" fill="#2b1a0e"/><path d="M130 207q-9 12-18 4M130 207q9 12 18 4" fill="none" stroke="#2b1a0e" stroke-width="3" stroke-linecap="round"/><ellipse cx="130" cy="225" rx="8" ry="10" fill="#ef7b6c"/></g>
+<g class="bob" style="--d:.8s"><polygon points="232,170 236,128 266,158" fill="#f28c28"/><polygon points="278,158 308,128 312,170" fill="#f28c28"/><polygon points="239,160 240,141 255,155" fill="#ffc9a0"/><polygon points="289,155 304,141 305,160" fill="#ffc9a0"/><circle cx="272" cy="195" r="50" fill="#f28c28"/><path d="M262 148v12M272 146v14M282 148v12" stroke="#c96d12" stroke-width="3" stroke-linecap="round"/><ellipse cx="272" cy="208" rx="22" ry="17" fill="#fbf3e4"/><ellipse cx="254" cy="188" rx="6" ry="8" fill="#2e7d4f"/><ellipse cx="290" cy="188" rx="6" ry="8" fill="#2e7d4f"/><ellipse cx="254" cy="188" rx="2" ry="6" fill="#111"/><ellipse cx="290" cy="188" rx="2" ry="6" fill="#111"/><polygon points="266,203 278,203 272,210" fill="#ef7b6c"/><path d="M272 210v5M272 215q-6 6-12 2M272 215q6 6 12 2M244 206h-24M244 212l-22 6M300 206h24M300 212l22 6" fill="none" stroke="#1f3d2b" stroke-width="2" stroke-linecap="round"/></g>
+</svg></div>
+</header>
+<section id="shop">
+<h2 data-k="Shop">Who are you shopping for?</h2>
+<input id="q" type="search" placeholder="Search breeds or products, e.g. Labrador" aria-label="Search breeds or products">
+<div id="hist" class="chips" hidden></div>
+<div class="tabs">
+<button data-p="dog" aria-pressed="true">🐶 Dog</button>
+<button data-p="cat" aria-pressed="false">🐱 Cat</button>
+<button data-p="bird" aria-pressed="false">🦜 Bird</button>
+</div>
+<div id="panel" aria-live="polite"></div>
+<button type="button" id="ckOpen">Check order</button> <button type="button" id="cxOpen" hidden>Cancel order</button>
+</section>
+<section id="products">
+<h2 data-k="Products">Picks for every pet</h2>
+<div class="pcards">
+<article class="pcard" style="--c:#ffd9a8"><div class="top" aria-hidden="true">🐶</div><div class="body"><h3>For dogs</h3><ul><li>Dry and wet food, treats and chews</li><li>Leashes, collars and cosy beds</li><li>Toys, shampoo and brushes</li></ul><a class="btn" href="https://wa.me/919692104804?text=Hi%20Panda%20Pet%20Hub%2C%20I%20want%20to%20know%20about%20dog%20products" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="pcard" style="--c:#cfe8d4"><div class="top" aria-hidden="true">🐱</div><div class="body"><h3>For cats</h3><ul><li>Dry and wet food, litter and trays</li><li>Scratching posts and carriers</li><li>Toys and grooming combs</li></ul><a class="btn" href="https://wa.me/919692104804?text=Hi%20Panda%20Pet%20Hub%2C%20I%20want%20to%20know%20about%20cat%20products" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+<article class="pcard" style="--c:#fde6b0"><div class="top" aria-hidden="true">🦜</div><div class="body"><h3>For birds</h3><ul><li>Seed mixes and feeders</li><li>Cages and perches</li><li>Cuttlebone and toys</li></ul><a class="btn" href="https://wa.me/919692104804?text=Hi%20Panda%20Pet%20Hub%2C%20I%20want%20to%20know%20about%20bird%20products" target="_blank" rel="noopener">Ask on WhatsApp</a></div></article>
+</div>
+<p class="note">Stock and prices change, so message us to check what is available today.</p>
+</section>
+<section id="services">
+<h2 data-k="Services">How we help</h2>
+<div class="grid">
+<div><h3>Feeding advice</h3><p>Not sure what to feed? Send us your pet’s type, age and weight and we’ll help you choose a suitable food.</p><a class="link" href="https://wa.me/919692104804?text=Hi%20Panda%20Pet%20Hub%2C%20I%20need%20feeding%20advice" target="_blank" rel="noopener">Ask about feeding →</a></div>
+<div><h3>Delivery details</h3><p>Send your order.</p><a class="link" href="tel:+919692104804">Call +91 96921 04804</a></div>
+</div>
+</section>
+</main>
+<footer id="visit"><div class="w">
+<h2>Come say hello</h2>
+<p>Address: Kalpana Square, Bhubaneswar, Odisha<br>Owner: Kanha Panda<br>Phone: <a href="tel:+919692104804">+91 96921 04804</a><br>Hours: Open 24/7</p>
+<p style="margin-top:1rem">Panda Pet Hub: happy pets, happy homes.</p>
+<p class="cta"><a class="btn" href="https://wa.me/919692104804?text=Hi%20Panda%20Pet%20Hub" target="_blank" rel="noopener">WhatsApp us</a><a class="btn ghost" href="tel:+919692104804">Call +91 96921 04804</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Kalpana%20Square%2C%20Bhubaneswar%2C%20Odisha" target="_blank" rel="noopener">Get directions</a></p>
+<p style="margin-top:2.5rem;padding-top:1rem;border-top:1px solid #10343a55;text-align:center">Developed by Aditya Keshari Panda<br>Contact for website: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=akpmains@gmail.com&su=Project%20Pet%20Hub" target="_blank" rel="noopener">akpmains@gmail.com</a></p>
+</div></footer>
+<script>
+const stock={
+dog:["Good things for dogs",["Dry and wet food","Treats and chews","Leashes and collars","Beds","Shampoo and brushes","Toys"]],
+cat:["Good things for cats",["Dry and wet food","Litter and trays","Scratching posts","Carriers","Grooming combs","Toys"]],
+bird:["Good things for birds",["Seed mixes","Cages","Perches","Feeders","Cuttlebone","Toys"]]};
+const panel=document.getElementById("panel"),btns=document.querySelectorAll("[data-p]");
+const breeds={
+dog:["Labrador Retriever","German Shepherd","Golden Retriever","Bulldog","Poodle","Beagle","Rottweiler","Siberian Husky","Pug","Dachshund","Doberman","Shih Tzu","Pomeranian","Great Dane","Chihuahua","Boxer"],
+cat:["Persian","Siamese","Maine Coon","Bengal","Ragdoll","British Shorthair","Sphynx","Scottish Fold","Abyssinian","Russian Blue","Birman","Norwegian Forest Cat","American Shorthair","Himalayan"],
+bird:["Budgerigar (Budgie)","Cockatiel","African Grey Parrot","Macaw","Lovebird","Cockatoo","Canary","Zebra Finch","Conure","Amazon Parrot","Eclectus Parrot"]},
+emo={dog:"🐶",cat:"🐱",bird:"🦜"};
+let cur="dog";
+const COL={'Labrador Retriever':'Black,White,Chocolate','German Shepherd':'Black & Tan,Sable,Black,White','Golden Retriever':'Light Golden,Golden,Dark Golden','Bulldog':'Fawn,White,Brindle,Red','Poodle':'White,Black,Brown,Apricot,Silver,Cream','Beagle':'Tricolour,Lemon & White,Red & White','Rottweiler':'Black & Tan,Black & Mahogany','Siberian Husky':'Black & White,Grey & White,Red & White,Pure White,Agouti','Pug':'Fawn,Black,Apricot,Silver','Dachshund':'Red,Black & Tan,Chocolate,Cream,Dapple','Doberman':'Black & Rust,Blue & Rust,Red & Rust,Fawn','Shih Tzu':'Gold & White,Black & White,Liver,Brindle,Silver','Pomeranian':'Orange,Cream,Black,White,Sable,Chocolate','Great Dane':'Fawn,Brindle,Blue,Black,Harlequin,Mantle','Chihuahua':'Fawn,Black,Chocolate,Cream,White,Tricolour','Boxer':'Fawn,Brindle,White','Persian':'White,Black,Blue,Cream,Red,Silver,Tabby','Siamese':'Seal Point,Blue Point,Chocolate Point,Lilac Point','Maine Coon':'Brown Tabby,Black,White,Red,Silver,Tortoiseshell','Bengal':'Brown Spotted,Brown Marbled,Snow,Silver','Ragdoll':'Seal,Blue,Chocolate,Lilac,Red,Cream','British Shorthair':'Blue-Grey,Black,White,Cream,Silver Tabby','Sphynx':'White,Black,Grey,Cream,Tabby','Scottish Fold':'White,Blue,Black,Cream,Silver Tabby,Calico','Abyssinian':'Ruddy,Red,Blue,Fawn','Russian Blue':'Blue-Grey','Birman':'Seal Point,Blue Point,Chocolate Point,Lilac Point','Norwegian Forest Cat':'Brown Tabby,Black,White,Red,Blue','American Shorthair':'Silver Tabby,Brown Tabby,Black,White,Blue,Calico','Himalayan':'Seal Point,Blue Point,Chocolate Point,Flame Point','Budgerigar (Budgie)':'Green,Blue,Yellow,White,Violet,Grey','Cockatiel':'Grey,Lutino (Yellow),Pied,Albino (White),Pearl','African Grey Parrot':'Grey (red tail),Dark Grey (maroon tail)','Macaw':'Scarlet Red,Blue & Gold,Green,Hyacinth Blue','Lovebird':'Green,Blue,Yellow,Lutino,Violet','Cockatoo':'White,Pink & Grey,Black','Canary':'Yellow,Orange,White,Red,Brown','Zebra Finch':'Grey,White,Fawn,Pied','Conure':'Green,Yellow,Orange,Red','Amazon Parrot':'Green,Yellow & Green,Blue & Green','Eclectus Parrot':'Green (male),Red & Blue (female)'};
+const H={black:'#1b1b1b',white:'#fafafa',yellow:'#f5d76e',gold:'#d9a441',fawn:'#d8b07a',brindle:'#7a5230',red:'#b8431f',chocolate:'#5a3320',brown:'#7a5230',blue:'#7d93a8',grey:'#8a8d91',silver:'#c3c6c9',cream:'#f3e5c0',apricot:'#f0b27a',orange:'#f08a24',sable:'#8c5a2b',tan:'#c98f56',green:'#3fae49',pink:'#f4a6b8',lilac:'#c4b5c9',seal:'#4a3a33',violet:'#8e6bbf',lemon:'#f2e27a',ruddy:'#a0522d',flame:'#e9843c',snow:'#f1ebdd',tabby:'#8d6e4a',calico:'#e0b36a',liver:'#5c3a2a',rust:'#a8531f',mahogany:'#6b2e17',lutino:'#f5e050',albino:'#fafafa',agouti:'#7b6a58',pied:'#d8cfc0',tricolour:'#6b4a33'};
+const sw=n=>{n=n.toLowerCase();const k=Object.keys(H).filter(x=>n.includes(x)).sort((a,b)=>n.indexOf(a)-n.indexOf(b)).slice(0,2).map(x=>H[x]);return !k.length?'#ccc':k.length<2?k[0]:'linear-gradient(135deg,'+k[0]+' 50%,'+k[1]+' 50%)'};
+const bchips=a=>'<div class="chips">'+a.map(i=>'<button class="chip" data-b="'+i+'">'+i+'</button>').join('')+'</div>';
+panel.onclick=e=>{const b=e.target.closest('[data-b]');if(!b)return;const n=b.dataset.b,old=panel.querySelector('.cbox'),same=old&&old.dataset.n===n;if(old)old.remove();panel.querySelectorAll('.chip.on').forEach(x=>x.classList.remove('on'));if(same)return;b.classList.add('on');const d=document.createElement('div');d.className='cbox';d.dataset.n=n;d.innerHTML='<b>'+n+' colours</b><div class="chips">'+(COL[n]||'').split(',').map((c,i)=>'<span data-c="'+c+'"'+(i?'':' class="sel"')+'><i style="background:'+sw(c)+'"></i>'+c+'</span>').join('')+'</div><p class="note"><a href="https://www.google.com/search?tbm=isch&q='+encodeURIComponent(n+' '+Object.keys(breeds).find(k=>breeds[k].includes(n)))+'" target="_blank" rel="noopener">See photos of '+n+' ↗</a></p><a class="btn wa" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a><button class="btn green tk">Reserve this pet</button><div class="tokbox" hidden></div>';const pet=Object.keys(breeds).find(k=>breeds[k].includes(n)),wa=d.querySelector('.wa'),sp=[...d.querySelectorAll('[data-c]')];let sel=sp[0]?sp[0].dataset.c:'';const upd=()=>{wa.href='https://wa.me/919692104804?text='+encodeURIComponent('Hello Panda Pet Hub, I would like to enquire about '+(sel?sel+' ':'')+n+' ('+pet+'). Is one currently available? Please share details.')};sp.forEach(s=>s.onclick=()=>{sel=s.dataset.c;sp.forEach(x=>x.classList.toggle('sel',x===s));upd()});const tbtn=d.querySelector('.tk'),tb=d.querySelector('.tokbox');sp.forEach(s=>s.addEventListener('click',()=>{tb.hidden=true}));
+tbtn.onclick=()=>{const t=newToken(),item=(sel?sel+' ':'')+n+' ('+pet+')',ok=ORDER_FORM.startsWith('https://docs.google.com/forms'),mk=(tag,cls,txt)=>{const e=document.createElement(tag);e.className=cls;e.textContent=txt;return e},lk=(cls,txt,href)=>{const a=mk('a',cls,txt);a.href=href;a.target='_blank';a.rel='noopener';return a};if(PREFILL){tb.innerHTML='<form class="oform"><p class="note">Your token number</p><p class="tokv"></p><label>Your name<input name="nm" autocomplete="name" required></label><label>Phone number<input name="ph" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" title="Enter your 10-digit mobile number" required></label><button class="btn green" type="submit">Confirm order</button><p class="note">We use your name and phone number only to handle your order. They are saved in our order sheet.</p><p class="note done" role="status"></p></form>';
+const f=tb.firstChild,done=f.querySelector('.done'),go=f.querySelector('button');f.querySelector('.tokv').textContent=t;
+f.onsubmit=async e=>{e.preventDefault();try{localStorage.setItem(t,item)}catch(x){}
+go.disabled=true;done.textContent='Sending…';
+const url='https://wa.me/919692104804?text='+encodeURIComponent('Hey, I am '+f.elements.nm.value.trim()+'. I want to buy '+item+'. My token no. is '+t+'.');
+window.open(url,'_blank','noopener');
+try{await saveToForm({TOKEN:t,NAME:f.elements.nm.value.trim()+' - '+item,PHONE:f.elements.ph.value,PET:item});done.textContent='Your order is on its way to us. Please press Send in WhatsApp. Thank you for your order. Please keep your token number safe. ';const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent='Open WhatsApp again';done.append(a);const info=document.createElement('span');info.style.cssText='display:block;margin-top:.5rem';info.textContent='Kindly send this message to inform the owner of your new order.';done.append(info)}
+catch(x){go.disabled=false;done.textContent='Order not sent. Check your internet and try again.'}};
+tb.hidden=false;return}
+tb.textContent='';const row=mk('div','cta2','');if(ok)row.append(lk('btn','Open form ↗',FORM(t,item)));const cp=mk('button','btn green','Copy token');cp.onclick=async()=>{try{await navigator.clipboard.writeText(t);cp.textContent='Copied ✓'}catch(e){cp.textContent='Select and copy'}setTimeout(()=>{cp.textContent='Copy token'},2000)};row.prepend(cp);tb.append(mk('p','note','Your reservation code for '+item),mk('p','tokv',t),mk('p','note',ORDER_FORM.includes('TEST')?'Fill in your name and phone number in the form that opened.':'Copy the code and paste it into the Token Number box in the form, then fill in your name and phone number.'),row);if(!ok)tb.append(mk('p','note','Our online form is not ready yet. Please call us and we will note your token.'));tb.hidden=false;if(ok&&ORDER_FORM.includes('TEST'))window.open(FORM(t,item),'_blank','noopener')};
+upd();b.parentElement.after(d)};
+const esc=s=>s.replace(/[&<>"]/g,c=>"&#"+c.charCodeAt(0)+";");
+const chips=a=>'<div class="chips">'+a.map(i=>"<span>"+i+"</span>").join("")+"</div>";
+const q=document.getElementById("q");
+function show(k){cur=k;const[t,l]=stock[k];panel.innerHTML="<h3>Popular breeds</h3><p class=\"note\">Tap a breed to see its available colours.</p>"+bchips(breeds[k])+'<h3 class="sub">'+t+"</h3>"+chips(l)+'<p class="note">Ask us on WhatsApp or call to check what is in stock.</p>';btns.forEach(b=>b.setAttribute("aria-pressed",b.dataset.p===k))}
+q.oninput=()=>{const v=q.value.trim().toLowerCase();if(!v)return show(cur);let h="";for(const k in stock){const f=i=>i.toLowerCase().includes(v),p=stock[k][1].filter(f),b=breeds[k].filter(f);if(p.length||b.length)h+='<h3 class="sub">'+emo[k]+" "+k+"</h3>"+bchips(b)+chips(p)}panel.innerHTML=h||"<h3>No match for “"+esc(q.value.trim())+"”</h3><p>Try another word, or ask us on WhatsApp.</p>"};
+btns.forEach(b=>b.onclick=()=>{q.value="";show(b.dataset.p);slide()});show("dog");
+
+// Sliding tab
+document.querySelectorAll(".btn,button").forEach(b=>b.addEventListener("click",()=>{b.classList.remove("jelly");void b.offsetWidth;b.classList.add("jelly")}));
+const tabs=document.querySelector(".tabs"),pill=document.createElement("span");
+pill.id="pill";tabs.append(pill);
+function slide(){const b=tabs.querySelector('[aria-pressed="true"]');Object.assign(pill.style,{width:b.offsetWidth+"px",height:b.offsetHeight+"px",transform:`translate(${b.offsetLeft}px,${b.offsetTop}px)`})}
+new ResizeObserver(slide).observe(tabs);
+
+// Search history (saved on this device)
+const hist=document.getElementById('hist'),hk=()=>'pph-hist';
+const getH=()=>{try{return JSON.parse(localStorage.getItem(hk()))||[]}catch(e){return []}};
+const setH=a=>{try{localStorage.setItem(hk(),JSON.stringify(a))}catch(e){}};
+function addH(){const v=q.value.trim();if(v.length<2)return;setH([v,...getH().filter(x=>x.toLowerCase()!==v.toLowerCase())].slice(0,8))}
+const TREND=['Labrador Retriever','German Shepherd','Persian','Golden Retriever','Maine Coon','Budgerigar (Budgie)'];
+function showH(){hist.textContent='';if(q.value){hist.hidden=true;return}
+const pick=x=>{q.value=x;q.oninput();addH();hist.hidden=true;q.blur()};
+const sec=(title,items,clear)=>{const t=document.createElement('p');t.className='note';t.style.cssText='width:100%;margin:.25rem 0 0';t.textContent=title;hist.append(t);items.forEach(x=>{const b=document.createElement('button');b.className='chip';b.textContent=x;b.onclick=()=>pick(x);hist.append(b)});if(clear){const c=document.createElement('button');c.className='chip';c.textContent='Clear';c.onclick=()=>{setH([]);hist.hidden=true};hist.append(c)}};
+const a=getH();if(a.length)sec('Recent searches on this device',a,true);
+sec('🔥 Trending searches',TREND,false);hist.hidden=false}
+q.addEventListener('focus',showH);
+q.addEventListener('input',()=>{hist.hidden=true});
+q.addEventListener('change',addH);
+q.addEventListener('blur',()=>setTimeout(()=>{hist.hidden=true},150));
+hist.addEventListener('pointerdown',e=>e.preventDefault());
+
+// Order form link: the Google Form link (token is pasted by the customer; put PET in the Selected pet field of a pre-filled link to auto-fill the pet)
+const ORDER_FORM='https://docs.google.com/forms/d/e/1FAIpQLSenAGiKak2S9l9nxZ6dpef32DHWZ9ssqFFlwupLDeqiyFBXcQ/viewform';
+const FORM=(t,i)=>ORDER_FORM.replace('TEST',encodeURIComponent(t)).replace('PET',encodeURIComponent(i));
+// Paste your form's pre-filled link (answers typed as NAME, PHONE, TOKEN) between the quotes
+const PREFILL='https://docs.google.com/forms/d/e/1FAIpQLSenAGiKak2S9l9nxZ6dpef32DHWZ9ssqFFlwupLDeqiyFBXcQ/viewform?usp=pp_url&entry.21052925=NAME&entry.1734454496=PHONE&entry.1798208322=TOKEN';
+function saveToForm(v){const u=new URL(PREFILL),body=new URLSearchParams();
+u.searchParams.forEach((val,key)=>{if(key.startsWith('entry.'))body.append(key,v[val]||val)});
+return fetch(u.origin+u.pathname.replace('viewform','formResponse'),{method:'POST',mode:'no-cors',body})}
+function newToken(){const a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',r=crypto.getRandomValues(new Uint8Array(6));return 'PPH-'+[...r].map(x=>a[x%a.length]).join('')}
+
+// Scroll reveal
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll("section h2,#q,.tabs,#panel,.pcard,.grid div,.ordercard,footer .w").forEach(el=>{el.classList.add("reveal");io.observe(el)});
+}
+
+// Silk background, condensed from React Bits' Silk
+(()=>{
+const c=document.getElementById("silk"),box=c.parentElement,gl=c.getContext("webgl2");
+if(!gl)return;
+const vs=`#version 300 es
+in vec2 a;void main(){gl_Position=vec4(a,0.,1.);}`,
+fs=`#version 300 es
+precision highp float;
+uniform vec2 res,mouse;uniform float time,touch;uniform vec3 wave;out vec4 o;
+void main(){
+vec2 uv=gl_FragCoord.xy/res,asp=vec2(res.x/res.y,1.);
+vec2 m=(uv-mouse)*asp;
+uv-=m*.08*touch*exp(-dot(m,m)/.1);
+vec2 q=(uv-wave.xy)*asp;float d=length(q),f=d-wave.z*.6;
+uv+=q/max(d,.0001)/asp*exp(-f*f*60.-wave.z/.72)*.034*sin(f*34.);
+uv.y+=.03*sin(8.*uv.x-time);
+float p=.6+.4*sin(5.*(uv.x+uv.y+cos(3.*uv.x+5.*uv.y)+.02*time)+sin(20.*(uv.x+uv.y-.1*time)));
+float n=clamp((p-.2)/.8,0.,1.);
+float g=fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453);
+o=vec4(vec3(.18,.49,.31)*(.3+.8*n)+pow(n,6.)*.18-g*.05,1.);
+}`;
+const pr=gl.createProgram();
+for(const[t,s]of[[gl.VERTEX_SHADER,vs],[gl.FRAGMENT_SHADER,fs]]){const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);gl.attachShader(pr,h)}
+gl.linkProgram(pr);
+if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){c.remove();return}
+gl.useProgram(pr);
+gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
+gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+const a=gl.getAttribLocation(pr,"a");gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+const U=n=>gl.getUniformLocation(pr,n),res=U("res"),mouse=U("mouse"),time=U("time"),touch=U("touch"),wave=U("wave");
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let t=0,last=0,over=0,k=0,mx=.5,my=.5,w=[0,0,9],seen=true;
+function draw(){gl.uniform2f(res,c.width,c.height);gl.uniform2f(mouse,mx,my);gl.uniform1f(time,t);gl.uniform1f(touch,k);gl.uniform3fv(wave,w);gl.drawArrays(gl.TRIANGLES,0,3)}
+new ResizeObserver(()=>{const r=Math.min(devicePixelRatio,1.5);c.width=c.clientWidth*r;c.height=c.clientHeight*r;gl.viewport(0,0,c.width,c.height);draw()}).observe(c);
+if(still)return;
+const at=e=>{const r=box.getBoundingClientRect();return[(e.clientX-r.left)/r.width,1-(e.clientY-r.top)/r.height]};
+box.onpointermove=e=>{[mx,my]=at(e);over=1};
+box.onpointerleave=()=>over=0;
+box.onpointerdown=e=>w=[...at(e),0];
+new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(box);
+requestAnimationFrame(function loop(now){const dt=Math.min(.05,(now-last)/1000);if(now-last>0){last=now;if(seen&&!document.documentElement.classList.contains('scrolling')){t+=dt*.5;w[2]+=dt;k+=(over-k)*dt*4;draw()}}requestAnimationFrame(loop)});
+let st;addEventListener('scroll',()=>{const c=document.documentElement.classList;c.add('scrolling');clearTimeout(st);st=setTimeout(()=>c.remove('scrolling'),150)},{passive:true});
+})();
+</script>
+
+<dialog id="cx"><form id="cxForm"><h3>Cancel your order</h3>
+<label>Token number<input id="cxToken" required placeholder="PPH-XXXXXX" autocomplete="off"></label>
+<p id="cxInfo" style="white-space:pre-line;margin-top:.6rem"></p><p id="cxMsg" role="status"></p>
+<button type="submit" id="cxGo">Yes, cancel my order</button> <button type="button" id="cxClose">Close</button></form></dialog>
+<style>
+#cxOpen{margin-top:1rem;background:var(--card);color:var(--ink)}
+#cx{margin:auto;border:0;border-radius:1.5rem;padding:1.5rem;width:min(22rem,90vw);box-sizing:border-box;background:var(--card);color:var(--ink)}
+#cx::backdrop{background:#0009}
+#cx input{display:block;width:100%;box-sizing:border-box;margin-top:.4rem;padding:.8rem 1rem;font:inherit;border-radius:2rem;border:2px solid var(--ink);text-transform:uppercase}
+#cx button{margin-top:.4rem}
+</style>
+<script>
+// Paste your Apps Script web app link (ends in /exec) between the quotes
+const CANCEL_URL='https://script.google.com/macros/s/AKfycbzIeDjTBS-PtwMekpSM5j2c-TpW_Hr0IQItMB4Rfpi-g9yvpJkTFNz9wvKIS5yFPvnOog/exec';
+(()=>{const $=i=>document.getElementById(i),d=$('cx');
+$('cxOpen').hidden=!CANCEL_URL;
+const get=k=>{try{return localStorage.getItem(k)||''}catch(x){return ''}};
+const show=()=>{const tk=$('cxToken').value.trim().toUpperCase(),done=get(tk+'-x'),item=get(tk);$('cxMsg').textContent='';$('cxGo').disabled=!!done;
+$('cxInfo').textContent=/^PPH-[A-Z0-9]{6}$/.test(tk)?(item?'Order: '+item+'\nStatus: '+(done?'Cancelled':'Pending'):done?'Status: Cancelled':'Order details are not saved on this device. You can still send a cancel request.'):''};
+$('cxToken').oninput=show;
+$('cxOpen').onclick=()=>{$('cxForm').reset();$('cxInfo').textContent='';$('cxMsg').textContent='';$('cxGo').disabled=false;d.showModal()};
+$('cxClose').onclick=()=>d.close();
+$('cxForm').onsubmit=e=>{e.preventDefault();const tk=$('cxToken').value.trim().toUpperCase(),m=$('cxMsg');
+if(!/^PPH-[A-Z0-9]{6}$/.test(tk)){m.textContent='Please enter your full token number, like PPH-ABC123.';return}
+let item='';try{item=localStorage.getItem(tk)||''}catch(x){}
+const url='https://wa.me/919692104804?text='+encodeURIComponent('Hey, I want to cancel my order'+(item?' for '+item:'')+'. My token no. is '+tk+'. Please mark it as Cancelled.');
+window.open(url,'_blank','noopener');
+saveToForm({TOKEN:tk,NAME:'CANCEL',PHONE:'9692104804'}).catch(()=>{});
+try{localStorage.setItem(tk+'-x','1')}catch(x){}
+$('cxInfo').textContent='Order: '+(item||tk)+'\nStatus: Cancelled';
+m.textContent='Your order is cancelled. Please press Send in WhatsApp to inform the shop. ';
+const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent='Open WhatsApp again';m.append(a);$('cxGo').disabled=true}})();
+</script>
+<dialog id="ck"><h3>Check your order</h3>
+<label>Token number<input id="ckToken" placeholder="PPH-XXXXXX" autocomplete="off"></label>
+<p id="ckInfo" role="status" style="white-space:pre-line;margin:.6rem 0"></p>
+<button type="button" id="ckClose">Close</button></dialog>
+<style>
+#ckOpen{margin-top:1rem;background:var(--card);color:var(--ink)}
+#ck{margin:auto;border:0;border-radius:1.5rem;padding:1.5rem;width:min(22rem,90vw);box-sizing:border-box;background:var(--card);color:var(--ink)}
+#ck::backdrop{background:#0009}
+#ck input{display:block;width:100%;box-sizing:border-box;margin-top:.4rem;padding:.8rem 1rem;font:inherit;border-radius:2rem;border:2px solid var(--ink);text-transform:uppercase}
+/* smooth scrolling: effects rest while the page moves */
+.scrolling .bob,.scrolling .jelly,.scrolling .glass::before{animation-play-state:paused!important}
+.reveal{filter:none!important}
+.reveal:not(.in){will-change:opacity,translate}
+nav.w,.glass{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+nav.w{background:color-mix(in srgb,var(--bg) 96%,transparent)!important}
+</style>
+<script>
+(()=>{const $=i=>document.getElementById(i),get=k=>{try{return localStorage.getItem(k)||''}catch(x){return ''}};
+$('ckOpen').onclick=()=>{$('ckToken').value='';$('ckInfo').textContent='';$('ck').showModal()};
+$('ckClose').onclick=()=>$('ck').close();
+$('ckToken').oninput=()=>{const tk=$('ckToken').value.trim().toUpperCase(),item=get(tk),off=get(tk+'-x');
+$('ckInfo').textContent=/^PPH-[A-Z0-9]{6}$/.test(tk)?(item?'Order: '+item+'\nStatus: '+(off?'Cancelled':'Pending'):off?'Status: Cancelled':'No order with this token is saved on this device. Please ask us on WhatsApp.'):''}})();
+</script>
+</body>
+</html>
